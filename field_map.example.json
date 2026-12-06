@@ -1,0 +1,16 @@
+{
+  "_설명": "바꿀 키만 남기고 지워도 됩니다. 값 = 사용하는 검사기록 시스템의 실제 필드·파라미터 이름. '_'로 시작하는 키는 무시됩니다.",
+  "record_id": "record_id",
+  "operator_id": "operator_id",
+  "operator_name": "operator_name",
+  "device_id": "device_id",
+  "device_name": "device_name",
+  "exam_date": "exam_date",
+  "patient_no": "patient_no",
+  "list_key": "items",
+  "total_key": "total",
+  "param_date_from": "date_from",
+  "param_date_to": "date_to",
+  "param_page": "page",
+  "param_page_size": "page_size"
+}

@@ -1,0 +1,6 @@
+requests>=2.31
+pyodbc>=5.0
+openpyxl>=3.1
+pywebview>=5.0
+# 빌드용(실행에는 불필요)
+# pyinstaller>=6.0

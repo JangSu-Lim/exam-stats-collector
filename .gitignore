@@ -1,0 +1,14 @@
+.env
+config.ini
+*.log
+logs/
+*.db
+__pycache__/
+*.bak
+node_modules/
+.venv/
+build/
+dist/
+*.xlsx
+*.ico
+field_map.json
