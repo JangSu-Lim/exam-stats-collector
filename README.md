@@ -152,3 +152,7 @@ build.bat        :: 의존성 설치 → dist\ExamStats.exe
 
 - 장비 점수는 장비 이름(`device_name`) 기준입니다. 이름이 유일하다는 전제입니다.
 - 새 지표는 `database.cross_operator_device_date` 결과를 `statistics`의 집계 함수에 넣어 보기만 추가하면 됩니다.
+
+## 설계 노트
+
+설계 판단(결정 / 대안 / 선택과 이유 / 트레이드오프 / 검증 / 처음엔 몰랐던 것)은 [docs/DESIGN_NOTES.md](docs/DESIGN_NOTES.md) 에 정리했다. 변경 이력은 [CHANGELOG.md](CHANGELOG.md).
